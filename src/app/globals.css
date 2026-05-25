@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #FF8F73;
+  --color-primary-dark: #E57A60;
+  --color-secondary: #9BD2BE;
+  --color-background: #FDFBF7;
+  --color-surface: #FFFFFF;
+  --color-text-main: #4A4A4A;
+  --color-text-light: #8A8A8A;
+  
+  --font-sans: var(--font-mplus);
+}
+
+:root {
+  --background: #FDFBF7;
+  --foreground: #4A4A4A;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+/* Utils */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Animations */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out forwards;
+}
